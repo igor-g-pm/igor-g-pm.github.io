@@ -2,7 +2,7 @@
 
 _Data utworzenia: 2026-06-22_
 
-_Data ostatniej modyfikacji: 2026-06-22_
+_Data ostatniej modyfikacji: 2026-07-10_
 
 Moje osobiste rekomendacje i zalecenia dot. AI i LLM — jak pracować, co wybierać i kiedy.
 
@@ -29,13 +29,15 @@ Często możemy wybrać też, jak dużo model ma myśleć (effort level). Startu
 
 #### Wskazane gdy dostępne
 
-- ~~Claude Fable 5 (Do najtrudniejszych zadań)~~(niedostępny),
+- GPT-5.6 (cała rodzina: Sol, Terra, Luna) - do najtrudniejszych zadań, według benchmarków ten sam poziom co Fable, przy niższym koszcie per 1M in/out token, niższym generowaniu tokenów(UWAGA: osobiście jeszcze nie testowałem więc to polecenie jest na podstawie benchmarków oraz tego co widziałem, że było generowane przez innych ludzi podczas pracy z tymi modelami),
+- Claude Fable 5 - do najtrudniejszych zadań,
 - GPT-5.5 (Według mnie najlepszy model, wygrywa w DeepSWE pod względem inteligencji, ilości tokenów, które potrzebuje, żeby rozwiązać zadanie, oraz kosztu per zadanie),
 - Claude Opus 4.8 (Bardzo mocny model, porównywalny pod względem inteligencji z GPT-5.5, zazwyczaj potrzebuje więcej tokenów i kosztuje więcej per zadanie według benchmarków, dlatego jest umieszczony niżej),
 
 #### Zapasowe
 
-- Composer 2.5 (Czarny koń: testuję go ostatnio w Grok Build, radzi sobie nieźle przy tworzeniu aplikacji od podstaw i ewentualnych prośbach o nowe featury, jednocześnie jest bardzo tani — 0.5$/M Input, 2.5$/M Output; model jest fine-tunowany w celach programistycznych i wyłącznie do tego powinien być wykorzystywany),
+- Grok 4.5 - jestem jedynie po kilku godzinach testowania, w prywatnych testach rozwiązywał zadania, z którymi inne modele(wykluczam najwyższe modele Claudea i GPT) z których korzystałem miały problemy, całkiem szybki, dobra jakość outputu, zamierzam potestować dłużej jeżeli nic nowego i wartego uwagi się nie pojawi,
+- Composer 2.5 (Czarny koń: testuję go przez pewien okres w Grok Build zanim zacząłem testować Groka 4.5, radzi sobie nieźle przy tworzeniu aplikacji od podstaw i ewentualnych prośbach o nowe featury, jednocześnie jest bardzo tani — 0.5$/M Input, 2.5$/M Output; model jest fine-tunowany w celach programistycznych i wyłącznie do tego powinien być wykorzystywany),
 - GPT-5.4, GPT-5.3-Codex,
 - Claude Opus 4.7,
 
@@ -63,6 +65,10 @@ W tej kategorii nadal korzystałbym z powyższych modeli, ewentualnie dołożył
 - [GitNexus](https://github.com/abhigyanpatwari/GitNexus) — buduje przeszukiwalny graf wiedzy o repozytorium, pomagając agentom zrozumieć zależności, łańcuchy wywołań i relacje architektoniczne.
 - [repomix](https://github.com/yamadashy/repomix) — pakuje całe repozytorium w jeden, przyjazny dla LLM plik, gotowy do wrzucenia do Claude, ChatGPT i innych asystentów.
 
+
+## Asystenci AI do spotkań
+
+- [meetily](https://github.com/Zackriya-Solutions/meetily) — prywatny, self-hostowany asystent do spotkań: transkrypcja mowy (Whisper/Parakeet) i podsumowania AI (Ollama, Claude, Groq lub własny endpoint) działające lokalnie, bez wysyłania danych do chmury.
 
 ## Benchmarki
 
