@@ -1,5 +1,9 @@
 # Peoplemore website revamp
 
+_Data utworzenia: 2026-05-15_
+
+_Data ostatniej modyfikacji: 2026-05-15_
+
 Źle podszedłem do tego zadania zacząłem skupiać się za bardzo na modelach i outpucie, a nie na narzędziach to też nauczka dla mnie, żeby skupiać się na odpowednich metrykach. Jednak szkoda, żeby tyle materiału się zmarnowało, więc oprócz czystego feedbacku zostawiam również to co narzędzia i modele wygenerowały. To co znajdziecie w sekcji "Single-file page generation" to właśnie rzultat testów modeli, a nie narzędzi - wydaje mi się nie potrzebny do naszych testów ewentaulnie może być ciekawy w przyszłości jakbyśmy chcieli porównywać modele.
 
 ---

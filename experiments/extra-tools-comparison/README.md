@@ -1,5 +1,9 @@
 # Porównanie ekstra featerów & tooli
 
+_Data utworzenia: 2026-05-18_
+
+_Data ostatniej modyfikacji: 2026-05-18_
+
 Porównałem co dostajemy "w pamiecie" od każdego z providerów.
 
 [→ View comparison table](compare.html)
