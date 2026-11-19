@@ -4,9 +4,11 @@
 
 _Data utworzenia: 2026-06-22_
 
-_Data ostatniej modyfikacji: 2026-07-10_
+_Data ostatniej modyfikacji: 2026-11-19_
 
-Wstęp historyczny.
+**TL;DR:** Najnowsze modele są często uczone w oparciu o aktualne trendy, a jednoczesnie modele są coraz inteligetniejsze. W wielu przypadkach korzystanie z tych frameworków z nowszymi modelami oznacza dłuższy czas oczekiwania i większy koszt, a jednocześnie taki sam, a czasami nawet gorszy efekt. Najlepiej przetestować na swoim use-case'ie czy to nam pomaga czy raczej przeszkadza.
+
+### Wstęp historyczny.
 
 Gdy modele wchodziły na rynek, nie były tak inteligentne jak obecnie. W tamtym okresie powstał hack, żeby dodawać do prompta frazę "think deeply" lub "think step by step", co symulowało złożone myślenie i poprawiało jakość odpowiedzi. Po tej sytuacji modele domyślnie dodawały ukryte "thought tokens", które wymuszały myślenie na modelach — nazywamy to "Chain of Thought".
 To przykład iteracji, gdzie prompt engineering usprawniał jakość generowanych odpowiedzi na tyle, że zdecydowano się na domyślne wykorzystywanie tego podejścia w późniejszych modelach. Podobnie jest z "uprzężami" jak Codex czy Claude Code — gdy pojawia się coś, co poprawia jakość generowanego kodu, często taka funkcjonalność jest przenoszona do innych pluginów.
