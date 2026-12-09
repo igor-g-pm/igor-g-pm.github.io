@@ -4,7 +4,7 @@
 
 _Data utworzenia: 2026-06-22_
 
-_Data ostatniej modyfikacji: 2026-11-19_
+_Data ostatniej modyfikacji: 2026-12-09_
 
 **TL;DR:** Osobiście polecam korzystanie z jakiegoś ADE, bo zwiększa efektywność pracy — można pracować nad kilkoma projektami jednocześnie, a przy tym nie trzeba otwierać wielu terminali osobno, bo są one zarządzane właśnie z poziomu ADE. Obecnie korzystam z [Orca](https://onorca.dev/).
 
@@ -30,3 +30,16 @@ Jeżeli nadal nie jesteśmy zadowoleni z tego, jak działają te rozwiązania, z
 - [Google ADK](https://google.github.io/adk-docs/) (Agent Development Kit),
 - [LangGraph](https://www.langchain.com/langgraph) — popularny przy bardziej rozbudowanych, wieloetapowych agentach,
 - [Mastra](https://mastra.ai/) (TypeScript), [Pydantic AI](https://ai.pydantic.dev/) (Python),
+
+## Boty (agenci ogólnego przeznaczenia)
+
+Osobną kategorią są "boty" — agenci, którzy nie służą tylko do programowania, ale wykonują zadania w naszym imieniu, często na własnej wirtualnej maszynie (przeglądarka, terminal, pliki), z której mogą korzystać tak jak my. Przykłady:
+
+- [Grok Bot](https://x.ai/news/introducing-grok-bot) (xAI) — bot działa na trwałym komputerze w chmurze i może korzystać z aplikacji oraz stron tak jak my,
+- [Hermes Agent](https://github.com/NousResearch/hermes-agent) (Nous Research, open-source) — od ostatniej aktualizacji Hermes Desktop jest dostępny także przez web UI, dzięki czemu mamy dostęp do botów oraz do wirtualnej maszyny, z której bot może korzystać (podobnie jak w Grok Bocie), bez instalowania aplikacji desktopowej,
+- alternatywy open-source dla Grok Bota:
+  - [OpenBot](https://openbot.run/) — polski projekt, darmowa aplikacja desktopowa uruchamiająca agentów jako zespół na naszym komputerze, z wykorzystaniem posiadanej subskrypcji (ChatGPT, Claude, Gemini, Grok) albo własnego modelu,
+  - [OpenMausBot](https://github.com/milind-soni/OpenMausBot) — z wirtualną maszyną, z której mogą korzystać boty,
+  - [Rakazo](https://github.com/elie222/rakazo) — z możliwością wyboru własnego modelu i sandboxa,
+
+Osobiście nadal korzystam z [Orca](https://onorca.dev/), w którym również można tworzyć boty. Wróciłem też dzisiaj do testowania Hermesa — czekałem właśnie na to, żeby boty były dostępne bez instalowania Hermes Desktopa — ale nie mam jeszcze wyrobionej opinii.
